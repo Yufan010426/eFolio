@@ -1,0 +1,31 @@
+/* ========== 3.3 Tag Selector：样式化标题 ========== */
+h1 {
+  text-align: center;
+  margin-top: 20px;
+  /* 右下方投影，讲义示例为 4px 4px rgba(0,0,0,0.5) */
+  text-shadow: 4px 4px 0px rgba(0, 0, 0, 0.5);
+}
+
+/* ========== 3.4 Class Selector：让整个表单居中显示 ========== */
+.form {
+  text-align: center;   /* 让 label 等行内元素在容器里居中 */
+  margin-top: 50px;     /* 与页面顶部拉开距离 */
+}
+
+/* ========== 3.5 ID Selector + :focus：输入框聚焦高亮 ========== */
+/* 聚焦（focus）时的边框和背景变化，提升可用性 */
+#username:focus,
+#password:focus,
+#isAustralian:focus,
+#reason:focus,
+#gender:focus {
+  border-color: #ff6347;        /* tomato 边框色（更明显） */
+  background-color: #ffebbb;    /* 浅桃色背景，和讲义接近 */
+  outline: none;                /* 去掉浏览器默认 outline */
+}
+
+/* ========== 3.6 Attribute Selector：默认高亮特定控件 ========== */
+/* 讲义让我们演示基于属性的选择器；这里对 id="gender" 的 select 给默认灰底 */
+select[id="gender"] {
+  background-color: #d3d3d3;    /* lightgray 默认底色 */
+}
